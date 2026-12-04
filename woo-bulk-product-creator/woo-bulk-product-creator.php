@@ -372,7 +372,7 @@ final class Woo_Bulk_Product_Creator {
             }
 
             // Handle file upload
-            require_once(ABSPATH . 'wp-admin', 'includes_file.php');
+            require_once ABSPATH . 'wp-admin/includes/file.php';
             $attachment_id = media_handle_upload('images', 0, array(), array('test_form' => false));
 
             if (is_wp_error($attachment_id)) {
