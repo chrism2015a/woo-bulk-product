@@ -1,0 +1,281 @@
+/* Woo Bulk Product Creator - Admin Styles */
+
+.woo-bulk-admin {
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+.woo-bulk-admin h1 {
+    margin-bottom: 20px;
+}
+
+.woo-bulk-container {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+    padding: 20px;
+    border-radius: 4px;
+}
+
+.woo-bulk-step {
+    margin-bottom: 20px;
+}
+
+.woo-bulk-step h2 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #2271b1;
+}
+
+.woo-bulk-hidden {
+    display: none;
+}
+
+/* Upload Zone */
+.woo-bulk-upload-zone {
+    border: 3px dashed #2271b1;
+    border-radius: 8px;
+    padding: 40px 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: #f6f7f7;
+}
+
+.woo-bulk-upload-zone:hover,
+.woo-bulk-upload-zone.dragover {
+    border-color: #135e96;
+    background: #f0f6fc;
+}
+
+.woo-bulk-upload-content {
+    pointer-events: none;
+}
+
+.woo-bulk-upload-content .dashicons {
+    font-size: 48px;
+    width: 48px;
+    height: 48px;
+    color: #2271b1;
+    margin-bottom: 10px;
+}
+
+.woo-bulk-upload-content p {
+    margin: 5px 0;
+    color: #50575e;
+}
+
+.woo-bulk-upload-hint {
+    font-size: 14px;
+    color: #8c8f94;
+}
+
+/* Progress Bar */
+.woo-bulk-progress {
+    margin-top: 20px;
+}
+
+.woo-bulk-progress-bar {
+    width: 100%;
+    height: 20px;
+    background: #f0f0f1;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.woo-bulk-progress-fill {
+    height: 100%;
+    width: 0%;
+    background: #2271b1;
+    transition: width 0.3s ease;
+    border-radius: 10px;
+}
+
+/* Preview Grid */
+.woo-bulk-preview {
+    margin-top: 20px;
+}
+
+.woo-bulk-preview h3 {
+    margin-top: 0;
+}
+
+.woo-bulk-preview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.woo-bulk-preview-item {
+    position: relative;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.woo-bulk-preview-item img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+}
+
+.woo-bulk-preview-item .file-name {
+    padding: 8px;
+    font-size: 12px;
+    color: #50575e;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.woo-bulk-preview-item .remove-image {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: #dc3232;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    font-size: 14px;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.woo-bulk-preview-item .remove-image:hover {
+    background: #b32d2e;
+}
+
+/* Form Styles */
+.woo-bulk-form {
+    margin-top: 20px;
+}
+
+.woo-bulk-form-row {
+    margin-bottom: 15px;
+}
+
+.woo-bulk-form-row label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #1d2327;
+}
+
+.woo-bulk-form-row .required {
+    color: #dc3232;
+}
+
+.woo-bulk-form-row input[type="text"],
+.woo-bulk-form-row input[type="number"],
+.woo-bulk-form-row select,
+.woo-bulk-form-row textarea {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #8c8f94;
+    border-radius: 4px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.woo-bulk-form-row input[type="text"]:focus,
+.woo-bulk-form-row input[type="number"]:focus,
+.woo-bulk-form-row select:focus,
+.woo-bulk-form-row textarea:focus {
+    border-color: #2271b1;
+    box-shadow: 0 0 0 1px #2271b1;
+    outline: none;
+}
+
+.woo-bulk-form-row.full-width textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.woo-bulk-form-row input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+.woo-bulk-category-select {
+    max-width: 300px;
+    margin-right: 10px;
+}
+
+.woo-bulk-new-category {
+    max-width: 300px;
+    margin-right: 10px;
+}
+
+.woo-bulk-actions {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #c3c4c7;
+}
+
+.woo-bulk-actions .button {
+    margin-right: 10px;
+}
+
+/* Results */
+.woo-bulk-results {
+    margin-top: 30px;
+}
+
+.woo-bulk-results h3 {
+    margin-top: 0;
+}
+
+.woo-bulk-results .result-success {
+    background: #f0f6fc;
+    border-left: 4px solid #00a32a;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+
+.woo-bulk-results .result-error {
+    background: #fcf0f1;
+    border-left: 4px solid #dc3232;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+
+.woo-bulk-results .result-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.woo-bulk-results .result-item img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* Responsive */
+@media (max-width: 782px) {
+    .woo-bulk-admin {
+        margin: 10px;
+    }
+
+    .woo-bulk-preview-grid {
+        grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    }
+
+    .woo-bulk-category-select,
+    .woo-bulk-new-category {
+        max-width: 100%;
+        margin-bottom: 10px;
+    }
+}
